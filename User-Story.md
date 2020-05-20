@@ -44,7 +44,7 @@ I can purchase the products Which I have added in the cart.
 
 **Acceptance Criteria**
 The user can able to choose one of the following methods like PAYTM, credit card, Debit card, Paypal.
-<img>
+![image](https://user-images.githubusercontent.com/55681132/82437970-f053c000-9ab5-11ea-8c17-6738faf1a29f.png)
 
 ## User Registration
 
