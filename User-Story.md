@@ -12,7 +12,7 @@
 1. I can see all the available products.
 2. I will be able to gain some information regarding the brand.
 3. I can save time by directly purchasing by clicking on the shop button rather than going to shop and searching about it.
-<<img1>>
+![IMG_20200520_121305](https://user-images.githubusercontent.com/55681132/82437752-90f5b000-9ab5-11ea-80e6-3bb51ee9e284.jpg)
 
 
 ## Shop Page Feature
