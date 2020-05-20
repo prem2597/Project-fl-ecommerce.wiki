@@ -9,6 +9,57 @@
 4. Includes the header and footer.
 
 **So that**
-1. I can know all the products available.
+1. I can see all the available products.
 2. I will be able to gain some information regarding the brand.
 3. I can save time by directly purchasing by clicking on the shop button rather than going to shop and searching about it.
+<<img1>>
+
+
+## Shop Page Feature
+
+**As a customer** I want my Shop page to contain the following features :
+1. Hamburger menu containing filters for men's wear, women's wear, and jewllery.
+2. A page where all the available products to be displayed.
+3. Filter options - to apply user preferences.
+4. Add to the cart option for each product on the products page.
+
+**So that**
+1. The customer will be able to see all the available categories.
+2. The user can click on the product that is showing on the shop page to see more details of the product.
+3. The user will be able to add the product to the cart when clicking on the 'add to cart' button.
+
+**Acceptance criteria**
+1. If the user is a registered user for the website, he/she can add his/her interesting products to the cart and buy them by completing the payment.
+2. Or else, the user is to be allowed to log in to the website first before allowing the user to add the product to the cart and complete the payment.
+
+## Payment gateway
+**As a customer**
+1.    Clicking on Item
+2.    Clicking on Add Cart
+3.    Clicking on the View cart
+4.    Clicking on payment options
+
+**So that**
+I can purchase the products Which I have added in the cart.
+
+**Acceptance Criteria**
+The user can able to choose one of the following methods like PAYTM, credit card, Debit card, Paypal.
+<img>
+
+## User Registration
+
+**As a customer**, I want a unique ID, through which I can add my address & phone number and also maintain the cart details.
+**So that**
+1. The address will be automatically updated as I purchase a product.
+2. I can keep track of my cart values and buy some other time as well.
+
+
+## Inventory sync
+
+**As an Admin**, I want to share the same accurate available number of products in all the platforms.
+
+Given: After the user purchased a product on Amazon,
+When: the payment was completed then the quantity will be reduced by, as per the purchase 
+Then: immediately using some third party API’s the quantity should be reduced in all the other platforms like the Padmahastha website etc.
+
+<img>
