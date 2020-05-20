@@ -63,4 +63,4 @@ Given: After the user purchased a product on Amazon,
 When: the payment was completed then the quantity will be reduced by, as per the purchase 
 Then: immediately using some third party API’s the quantity should be reduced in all the other platforms like the Padmahastha website etc.
 
-<img>
+![20200520_110858](https://user-images.githubusercontent.com/55681132/82438093-1ed19b00-9ab6-11ea-8669-9df8ee3c83fd.jpg)
