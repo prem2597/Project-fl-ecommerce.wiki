@@ -49,6 +49,7 @@ The user can able to choose one of the following methods like PAYTM, credit card
 ## User Registration
 
 **As a customer**, I want a unique ID, through which I can add my address & phone number and also maintain the cart details.
+
 **So that**
 1. The address will be automatically updated as I purchase a product.
 2. I can keep track of my cart values and buy some other time as well.
