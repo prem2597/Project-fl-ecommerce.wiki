@@ -1,4 +1,6 @@
 # Ecommerce
+***
+***
 
 ## Home Page Feature
 
@@ -14,6 +16,7 @@
 3. I can save time by directly purchasing by clicking on the shop button rather than going to shop and searching about it.
 ![IMG_20200520_121305](https://user-images.githubusercontent.com/55681132/82437752-90f5b000-9ab5-11ea-80e6-3bb51ee9e284.jpg)
 
+***
 
 ## Shop Page Feature
 
@@ -32,6 +35,8 @@
 1. If the user is a registered user for the website, he/she can add his/her interesting products to the cart and buy them by completing the payment.
 2. Or else, the user is to be allowed to log in to the website first before allowing the user to add the product to the cart and complete the payment.
 
+***
+
 ## Payment gateway
 **As a customer**
 1.    Clicking on Item
@@ -46,6 +51,8 @@ I can purchase the products Which I have added in the cart.
 The user can able to choose one of the following methods like PAYTM, credit card, Debit card, Paypal.
 ![image](https://user-images.githubusercontent.com/55681132/82437970-f053c000-9ab5-11ea-8c17-6738faf1a29f.png)
 
+***
+
 ## User Registration
 
 **As a customer**, I want a unique ID, through which I can add my address & phone number and also maintain the cart details.
@@ -54,6 +61,7 @@ The user can able to choose one of the following methods like PAYTM, credit card
 1. The address will be automatically updated as I purchase a product.
 2. I can keep track of my cart values and buy some other time as well.
 
+***
 
 ## Inventory sync
 
