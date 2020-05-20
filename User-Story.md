@@ -1,6 +1,6 @@
 # Ecommerce
 
-### Home Page Feature
+## Home Page Feature
 
 **As a customer** I want the following features :
 1. To know all the available brands when I am on the home page.
