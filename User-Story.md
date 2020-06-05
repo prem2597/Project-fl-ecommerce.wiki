@@ -72,3 +72,21 @@ When: the payment was completed then the quantity will be reduced by, as per the
 Then: immediately using some third party API’s the quantity should be reduced in all the other platforms like the Padmahastha website etc.
 
 ![20200520_110858](https://user-images.githubusercontent.com/55681132/82438093-1ed19b00-9ab6-11ea-8669-9df8ee3c83fd.jpg)
+
+***
+
+## Admin's orders Received page
+
+**As an Admin**, I want to view all the ordered that are placed. That includes id, username, date of order, the total amount received, paid or not, delivered, actions, and delete.
+Then: if the admin clicks on actions, then he has to redirect to the order page. The order page should contain order id, order summary, shipping address, payment method, items ordered.
+Once you press on deliver the order, the page will be redirected back to the order page showing the order to be delivered.
+
+**So that**
+1. The admin must be able to view all products that have been ordered.
+
+2. He must be able to view the order summary and once he clicks on the deliver order option, the status of order delivered must turn true.
+
+![Screenshot from 2020-06-05 11-46-09](https://user-images.githubusercontent.com/55681132/83843376-77de3780-a722-11ea-9169-ae4b11d0b210.png)
+
+![Screenshot from 2020-06-05 11-46-30](https://user-images.githubusercontent.com/55681132/83843433-93494280-a722-11ea-8c26-fb3ded4f3204.png)
+
