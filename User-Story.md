@@ -84,9 +84,32 @@ Once you press on deliver the order, the page will be redirected back to the ord
 **So that**
 1. The admin must be able to view all products that have been ordered.
 
-2. He must be able to view the order summary and once he clicks on the deliver order option, the status of order delivered must turn true.
+2. He must be able to view the order summary and once he clicks on the deliver order option, the status of the order delivered must turn true.
 
 ![Screenshot from 2020-06-05 11-46-09](https://user-images.githubusercontent.com/55681132/83843376-77de3780-a722-11ea-9169-ae4b11d0b210.png)
 
 ![Screenshot from 2020-06-05 11-46-30](https://user-images.githubusercontent.com/55681132/83843433-93494280-a722-11ea-8c26-fb3ded4f3204.png)
 
+***
+
+## Admin's product Input page
+
+**As an Admin**, When I click on Products in the header. I must be able to :
+1. To input products into my page so that all the customers will be able to view these products.
+2. I must be able to view all my products in one single page and edit and delete these products. When I click on edit, it must take me to the create product form window with these product details already entered.
+3. I must be able to create new products when I click on the Create new Products page.
+4. When I click on Create product a new page must open which will contain a form window with the following options:
+ (a) name, brand, image, price, category, count in stock, description.
+ (b) once I click on create order, I must be redirected to my products page with this order included.
+
+**So that**
+The admin must be able to view all his products once he clicks on products and must be able to create new products.
+
+![Screenshot from 2020-06-05 11-46-51](https://user-images.githubusercontent.com/55681132/83843929-a9a3ce00-a723-11ea-917a-9b0cb5685d73.png)
+
+
+![Screenshot from 2020-06-05 11-47-37](https://user-images.githubusercontent.com/55681132/83843964-b88a8080-a723-11ea-82e5-cab5d4aabcd7.png)
+
+
+***
+***
